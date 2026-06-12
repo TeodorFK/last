@@ -8,4 +8,4 @@ app.set('view engine', 'ejs');
 app.use(express.static(path.join(__dirname, 'public')));
 
 app.use(router);
-app.listen(3000);
+app.listen(8000);
